@@ -14,7 +14,7 @@ This tool allows you to choose the window system. The Mac driver is the default 
 Advanced  
 
 Configuration  
-Here you set the default windows executable to run when you double-click the wrapper like any other macOS app.
+Here you set the default Windows executable to run when you double-click the wrapper like any other macOS app.
 
 Tools  
 Here you can access utilities.  
