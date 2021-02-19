@@ -21,4 +21,5 @@ Here you can access utilities.
 winecfg, winetricks, etc. are embedded and do not apply system-wide but to the one bundle only.
 
 Options  
-Here you can configure the interface between macOS and Wine. How your folders are accessed by the wrapper, how to exit wine, etc.
+Here you can configure the interface between macOS and Wine.  
+How your folders are accessed by the wrapper, how to exit wine, etc.
