@@ -8,5 +8,5 @@ vcrun2019, d3dx10_43, d3dx11_43, d3dcompiler_43 or 46 or 47.
 
 * Some games use Xaudio. Faudio is a good open reimplementation if you need an alternative.
 
-* With the Custom EXE Creator, and Aliases, you can install multiple programs/games inside a single wrapper.
+* With the Custom EXE Creator, and Aliases, you can install multiple programs/games inside a single wrapper.  
 Aliases allow you to make shortcuts outise the wrapper.
