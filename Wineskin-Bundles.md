@@ -2,7 +2,7 @@ Wineksin bundles or wrappers are like bottled Wine prefixes.
 They are independant and entirely different from one another.
 
 You can manage a wrapper by double-clicking it, that shoudld launch Wineskin.   
-An application inside the wrapper, you can find Wineskin.app directly by RMB on Wrapper.app and select "Show Package Contents".
+An application inside the wrapper, you can find Wineskin.app directly by RMB on  Wrapper.app and select "Show Package Contents".
 
 Install Software  
 This tool allows you to run a Setup Executable or to move/copy folders inside the wrapper /drive_c.
