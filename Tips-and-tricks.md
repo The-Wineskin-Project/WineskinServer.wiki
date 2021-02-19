@@ -1,6 +1,6 @@
 * To enable DXVK, use Winetricks and execute "dxvk_macos.verb".  
 This will copy d3d10, d3d11 and dxgi dlls to your wrapper and edit  
-its registry to override Wine defaults. It crashes often.  
+its registry to override Wine defaults. On Apple SoC M1, it crashes often.  
 Don't worry, return to Winetricks and try again.
 
 * Most recent games will need you to add, through Winetricks :  
