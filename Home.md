@@ -6,3 +6,7 @@ to serve the bundle and fill in Wine binaries et libraries.
 
 [Wineskin Winery](Wineskin-Winery)  
 [Wineskin Wrappers](Wineskin-Wrappers)
+
+### Unknown developer?
+
+Currently no component of Wineskin is code-signed & notarized due to the nature of Wineskin, Wineskin Winery will eventually be code-signed & notarized, however the Master Wrapper won't ever be code-signed & notarized as this will only be possible after the wrapper is fully generated.
