@@ -5,3 +5,5 @@ Don't worry, return to Winetricks and try again.
 
 * Most recent games will need you to add, through Winetricks :  
 vcrun2019, d3dx10_43, d3dx11_43, d3dcompiler_43 or 46 or 47.
+
+* Some games use Xaudio. Faudio is a good open reimplementation if you need an alternative.
