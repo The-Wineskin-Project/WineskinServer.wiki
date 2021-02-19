@@ -5,7 +5,7 @@ in /Applications or ~/Applications. The program is not co-signed, to launch it y
 it and select Open, then Cancel, then again RMB it and select Open, and Open.
 
 ### Wrapper Version  
-Under "Wrapper Version", you need to click "Update" to download the latest Wrapper available.
+Under "Wrapper Version", you need to click "Update" to download the latest Master Wrapper available.
 This will create a folder ~/Library/Application Support/Wineskin/Wrapper and save the Wrapper.app there.
 
 ### Installed Engines  
