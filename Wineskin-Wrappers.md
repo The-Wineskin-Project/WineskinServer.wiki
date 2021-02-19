@@ -1,4 +1,4 @@
-Wineksin bundles or wrappers are like bottled Wine prefixes.  
+Wineskin bundles or wrappers are like bottled Wine prefixes.  
 They are independant and entirely different from one another.
 
 You can manage a wrapper by double-clicking it, that shoudld launch Wineskin.   
