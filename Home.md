@@ -5,7 +5,7 @@ It consists of three primary components: Wineskin Winery to set up bundles, a Ma
 to serve the bundle and fill in Wine binaries et libraries.
 
 [Wineskin Winery](Wineskin-Winery)  
-[Wineskin Wrappers](Wineskin-Wrappers)
+[Wineskin Wrappers](Wineskin-Wrappers)  
 [Tips and tricks](Tips-and-tricks)
 
 ### Unknown developer?
