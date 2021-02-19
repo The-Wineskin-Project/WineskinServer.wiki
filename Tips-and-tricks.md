@@ -3,7 +3,8 @@ This will copy d3d10, d3d11 and dxgi dlls to your wrapper and edit
 its registry to override Wine defaults. It crashes often.  
 Don't worry, return to Winetricks and try again.
 
-* Most recent games will need you to add, through Winetricks : vcrun2019, d3dx10_43, d3dx11_43, d3dcompiler_43 or 46 or 47.
+* Most recent games will need you to add, through Winetricks :  
+vcrun2019, d3dx10_43, d3dx11_43, d3dcompiler_43 or 46 or 47.
 
 * You can create a wrapper titled "Games" and set /drive_c/Windows/explorer.exe as the default executable.
 You 
