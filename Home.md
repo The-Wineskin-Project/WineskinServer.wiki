@@ -8,9 +8,11 @@ and Engine(s) to fill in Wine binaries.
 [Wineskin Wrappers](Wineskin-Wrappers)  
 [Tips and tricks](Tips-and-tricks)
 
-Latest Wineskin Winery: 1.8.4.2  
-Latest Master Wrapper: Wineskin-2.9.0.7-rc4  
-Latest Engine: WS11WineCX64Bit20.0.2 / WS11WineCX20.0.2
+**Latest Wineskin Winery:** 1.8.4.2  
+**Latest Master Wrapper:** Wineskin-2.9.0.7-rc4  
+**Latest Engine:** WS11WineCX64Bit20.0.2 / WS11WineCX20.0.2
+
+***
 
 ### Unknown developer?
 
