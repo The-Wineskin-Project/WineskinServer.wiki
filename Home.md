@@ -6,6 +6,7 @@ to serve the bundle and fill in Wine binaries et libraries.
 
 [Wineskin Winery](Wineskin-Winery)  
 [Wineskin Wrappers](Wineskin-Wrappers)
+[Tips and tricks](Tips-and-tricks)
 
 ### Unknown developer?
 
