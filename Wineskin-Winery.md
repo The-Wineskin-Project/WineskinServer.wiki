@@ -1,4 +1,4 @@
-Wineskin Winery is an application dedicated to bundle creation.
+Wineskin Winery is an application dedicated to wrapper creation.
 
 After downloading the latest release archive, decompress it and place "Wineskin Winery.app"
 in /Applications or ~/Applications. The program is not co-signed, to launch it you can RMB (right mouse button) 
