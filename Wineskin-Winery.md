@@ -10,7 +10,7 @@ This will create a folder ~/Library/Application Support/Wineskin/Wrapper and sav
 
 ### Installed Engines  
 Under "Installed Engines", you need to click [+] to access a new window.  
-You can select an Engine to download through the drop-down menu,
+You can select an Engine to download with the drop-down menu,
 then click "Download and install".  
 This will create a folder ~/Library/Application Support/Wineskin/Engines and save engines packages there.
 
