@@ -15,5 +15,5 @@ then click "Download and install".
 This will create a folder ~/Library/Application Support/Wineskin/Engines and save engines packages there.
 
 ### New Blank Wrapper  
-With a Wrapper and an Engine, you can proceed and click "Create New Blank Wrapper". You can name the new bundle.
+With a Master Wrapper up to date and an Engine, you can proceed and click "Create New Blank Wrapper". You can name the new bundle.
 This will create a folder ~/Applications/Wineskin and save the Bundle.app there.
