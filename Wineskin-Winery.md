@@ -5,12 +5,14 @@ in /Applications or ~/Applications. The program is not co-signed, to launch it y
 it and select Open, then Cancel, then again RMB it and select Open, and Open.
 
 ### Wrapper Version  
-Under "Wrapper Version", you need to click "Update" to download the latest Master Wrapper available.
+Under "Wrapper Version", you need to click "Update" to download the latest Master Wrapper available.  
 This will create a folder ~/Library/Application Support/Wineskin/Wrapper and save the Wrapper.app there.
 
 ### Installed Engines  
-Under "Installed Engines", you need to click [+] to access a new window. You can select an Engine to download through the drop-down menu,
-then click "Download and install". This will create a folder ~/Library/Application Support/Wineskin/Engines and save engines packages there.
+Under "Installed Engines", you need to click [+] to access a new window.  
+You can select an Engine to download through the drop-down menu,
+then click "Download and install".  
+This will create a folder ~/Library/Application Support/Wineskin/Engines and save engines packages there.
 
 ### New Blank Wrapper  
 With a Wrapper and an Engine, you can proceed and click "Create New Blank Wrapper". You can name the new bundle.
