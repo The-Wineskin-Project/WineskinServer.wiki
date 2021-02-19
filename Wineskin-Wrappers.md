@@ -1,7 +1,7 @@
 Wineskin bundles or wrappers are like bottled Wine prefixes.  
 They are independant and entirely different from one another.
 
-You can manage a wrapper by double-clicking it, that shoudld launch Wineskin.   
+You can manage a wrapper by double-clicking it, that should launch Wineskin.   
 An application inside the wrapper, you can find Wineskin.app directly by RMB on  
 Wrapper.app and select "Show Package Contents".
 
