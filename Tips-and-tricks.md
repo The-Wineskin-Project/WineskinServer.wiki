@@ -14,6 +14,6 @@ inside a single wrapper. Aliases allow you to make shortcuts outside the wrapper
 * You can set /drive_c/windows/explorer.exe as the default executable ; after what it is easy to manage/view  
 your windows filesystem, e.g. launch custom tools directly like mod managers, setup executables etc.
 
-* You can uncheck "Map User Mac OS X folders in wrapper" to keep all files in the wrapper and make it very portable,  
-like configurations ini saved in %APPDATA% or My Documents, will find their way to  
+* You can uncheck "Map User Mac OS X folders in wrapper" to keep all files in the wrapper and make it very portable.  
+Files like configurations ini saved in %APPDATA% or My Documents, will find their way to  
 /drive_c/users/Wineskin/Local Settings/ or /drive_c/users/Wineskin/My Documents/
