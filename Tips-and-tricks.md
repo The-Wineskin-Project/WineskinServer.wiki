@@ -10,3 +10,6 @@ vcrun2019, d3dx10_43, d3dx11_43, d3dcompiler_43 or 46 or 47.
 
 * With the Custom EXE Creator (in Advanced Tools), and Aliases, you can install multiple programs/games  
 inside a single wrapper. Aliases allow you to make shortcuts outside the wrapper.
+
+* You can set /drive_c/windows/explorer.exe as the default executable ; after what it is easy to manage/view  
+your windows filesystem, e.g. launch custom tools directly like mod managers, setup executables etc.
