@@ -15,5 +15,5 @@ inside a single wrapper. Aliases allow you to make shortcuts outside the wrapper
 your windows filesystem, e.g. launch custom tools directly like mod managers, setup executables etc.
 
 * You can uncheck "Map User Mac OS X folders in wrapper" to keep all files in the wrapper and make it very portable,  
-like configurations ini saved in %APPDATA% or My Documents, in /drive_c/users/Wineskin/Local Settings/  
+like configurations ini saved in %APPDATA% or My Documents, will find their way to /drive_c/users/Wineskin/Local Settings/  
 or /drive_c/users/Wineskin/My Documents/
