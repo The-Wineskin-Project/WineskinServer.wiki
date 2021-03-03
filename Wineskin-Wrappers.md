@@ -23,3 +23,7 @@ winecfg, winetricks, etc. are embedded and do not apply system-wide but to the o
 ### Options  
 Here you can configure the interface between macOS and Wine.  
 How your folders are accessed by the wrapper, how to exit wine, etc.
+
+You can uncheck "Map User Mac OS X folders in wrapper" to keep all files in the wrapper and make it very portable.  
+Files like configurations ini saved in %APPDATA% or My Documents, will find their way to  
+/drive_c/users/Wineskin/Local Settings/ or /drive_c/users/Wineskin/My Documents/
