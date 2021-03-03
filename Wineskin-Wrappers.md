@@ -16,6 +16,8 @@ This tool allows you to choose the window system. The Mac driver is the default 
 ### Configuration  
 Here you set the default Windows executable to run when you double-click the wrapper like any other macOS app.
 
+You can choose an icon for your wrapper. You must select a file with the **.icns** extension.
+
 ### Tools  
 Here you can access utilities.  
 winecfg, winetricks, etc. are embedded and do not apply system-wide but to the one bundle only.
