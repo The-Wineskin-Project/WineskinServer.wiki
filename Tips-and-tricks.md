@@ -1,4 +1,4 @@
-* Since Wineksin is powered by Wine, you may find pointers regarding configuration,  
+* Wineskin is powered by Wine, you may find pointers regarding configuration,  
 dependencies and overrides necessary for a working program at : 
   - [WineHQ DB](https://appdb.winehq.org/)
   - [Lutris DB](https://lutris.net/games): look at install scripts
@@ -15,11 +15,8 @@ vcrun2019, d3dx10_43, d3dx11_43, d3dcompiler_43 or 46 or 47.
 * Some games use Xaudio. Faudio is a good open reimplementation if you need an alternative.
 
 * With the Custom EXE Creator (in Advanced Tools), and Aliases, you can install multiple programs/games  
-inside a single wrapper. Aliases allow you to make shortcuts outside the wrapper.
+inside a single wrapper. Aliases allow you to make shortcuts outside the wrapper.  
+__It is a better practice to tailor a wrapper for a single program.__
 
 * You can set /drive_c/windows/explorer.exe as the default executable ; after what it is easy to manage/view  
 your windows filesystem, e.g. launch custom tools directly like mod managers, setup executables etc.
-
-* You can uncheck "Map User Mac OS X folders in wrapper" to keep all files in the wrapper and make it very portable.  
-Files like configurations ini saved in %APPDATA% or My Documents, will find their way to  
-/drive_c/users/Wineskin/Local Settings/ or /drive_c/users/Wineskin/My Documents/
