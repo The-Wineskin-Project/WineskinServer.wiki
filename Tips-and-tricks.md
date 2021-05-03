@@ -2,7 +2,7 @@
 dependencies and overrides necessary for a working program at : 
   - [WineHQ DB](https://appdb.winehq.org/)
   - [Lutris DB](https://lutris.net/games): look at install scripts
-  - [ProtonDB](https://www.protondb.com/) : look at comments, look at issues in GitHub
+  - [ProtonDB](https://www.protondb.com/): look at comments, look at issues in GitHub
 
 * To enable DXVK, use Winetricks and execute a custom command "dxvk_macos.verb".  
 This will copy d3d10, d3d11 and dxgi dlls to your wrapper and edit  
