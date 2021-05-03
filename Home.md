@@ -5,7 +5,7 @@ It consists of three primary components: Wineskin Winery to set up wrappers, a M
 and Engine(s) to fill in Wine binaries.
 
 [Wineskin Winery](Wineskin-Winery)  
-[Wineskin Wrappers](Wineskin-Wrappers)  
+[Wineskin Launcher and Wrappers](Wineskin-Wrappers)  
 [Tips and tricks](Tips-and-tricks)
 
 **Latest Wineskin Winery:** 1.8.4.2  
