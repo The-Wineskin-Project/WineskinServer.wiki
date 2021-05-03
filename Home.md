@@ -24,6 +24,8 @@ Removing the quarantine flag before extraction means the extracted files will be
 Before extraction run the following command in Terminal:  
 `xattr -drs com.apple.quarantine /PATH/TO/DOWNLOADED/ARCHIVE.tar.xz`
 
+Installing using the provided brew command will avoid the quarantine flag.
+
 ### Unknown developer?
 
 Currently no component of Wineskin is code-signed & notarized due to the nature of Wineskin, Wineskin Winery will eventually be code-signed & notarized, however the Master Wrapper won't ever be code-signed & notarized as this will only be possible after the wrapper is fully generated.
