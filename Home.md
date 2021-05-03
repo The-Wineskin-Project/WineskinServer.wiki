@@ -15,7 +15,7 @@ and Engine(s) to fill in Wine binaries.
 ***
 ### IMPORTANT
 The quarantine flag needs to be removed from downloaded archives before extraction.  
-Removing the quarantine flag before extraction means the extracted files receive the quarantine flag.  
+Removing the quarantine flag before extraction means the extracted files will be quarantine free.  
 
 **Use the default Archive utility** (Keka won't do!)to deal with Wineskin archives.  
 Before extraction run the following command in Terminal:  
