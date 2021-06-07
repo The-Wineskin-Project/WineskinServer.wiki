@@ -9,7 +9,7 @@ and Engine(s) to fill in Wine binaries.
 [Tips and tricks](Tips-and-tricks)
 
 **Latest Wineskin Winery:** 1.8.4.2  
-**Latest Master Wrapper:** Wineskin-2.9.0.8  
+**Latest Master Wrapper:** Wineskin-2.9.0.8-1  
 **Latest Engine:** WS11WineCX64Bit20.0.2 / WS11WineCX20.0.2
 ## DXVK
 To enable DXVK, use Winetricks (Wineskin Launcher > Advanced > Tools)  
