@@ -16,6 +16,9 @@ To enable DXVK, use Winetricks (Wineskin Launcher > Advanced > Tools)
 and execute a custom command: `dxvk_macos.verb`  
 **Upstream DXVK does not work with macOS.**
 ***
+## Steam
+To have a functional Steam client requires using the most recent WineCX engine and add the following launch commands:   
+`-allosarches -cef-force-32bit -udpforce`
 ### IMPORTANT
 The quarantine flag needs to be removed from downloaded archives before extraction.  
 Removing the quarantine flag before extraction means the extracted files will be quarantine free.  
