@@ -17,6 +17,8 @@ and execute a custom command: `dxvk_macos.verb`
 **Upstream DXVK does not work with macOS.**
 ***
 ## Steam
+Install Steam from the winetricks menu as some options need to be disabled to avoid issues.
+
 To have a functional Steam client requires using the most recent WineCX engine and add the following launch commands:   
 `-allosarches -cef-force-32bit -udpforce`
 ### IMPORTANT
