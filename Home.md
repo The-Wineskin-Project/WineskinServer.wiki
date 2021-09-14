@@ -12,15 +12,19 @@ and Engine(s) to fill in Wine binaries.
 **Latest Master Wrapper:** Wineskin-2.9.0.9  
 **Latest Engine:** WS11WineCX64Bit20.0.4 / WS11WineCX20.0.4
 ## DXVK
-To enable DXVK, use Winetricks (Wineskin Launcher > Advanced > Tools)  
-and execute a custom command: `dxvk_macos.verb`  
+To enable DXVK, use Winetricks (Wineskin Launcher > Advanced > Tools)\
+and execute a custom command: `dxvk_macos.verb`\
 **Upstream DXVK does not work with macOS.**
+
+_If you experience lockups check the ``LastRunWine.log`` for "GPU Lost"_\
+_Try using the following [libMoltenVK.dylib](https://github.com/Gcenx/MoltenVK/releases/download/v1.1.3/macos_cx21.tar.xz) this compile matches libMoltenVK from CrossOver-20_
+
 ***
 ## Steam
 Install Steam from the winetricks menu as some options need to be disabled to avoid issues.
 
 To have a functional Steam client requires using the most recent WineCX engine and add the following launch commands:   
-`-allosarches -cef-force-32bit -udpforce`
+`-udpforce -allosarches -cef-force-32bit`
 ### IMPORTANT
 The quarantine flag needs to be removed from downloaded archives before extraction.  
 Removing the quarantine flag before extraction means the extracted files will be quarantine free.  
