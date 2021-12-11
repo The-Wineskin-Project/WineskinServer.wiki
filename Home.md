@@ -8,7 +8,7 @@ and Engine(s) to fill in Wine binaries.
 [Wineskin Launcher and Wrappers](Wineskin-Launcher-and-Wrappers)  
 [Tips and tricks](Tips-and-tricks)
 
-**Latest Wineskin Winery:** 1.8.4.2  
+**Latest Wineskin Winery:** [1.8.4.2](https://github.com/Gcenx/WineskinServer/releases/download/V1.8.4.2/Wineskin.Winery.txz)  
 **Latest Master Wrapper:** Wineskin-2.9.0.9  
 **Latest Engine:** WS11WineCX64Bit20.0.4 / WS11WineCX20.0.4
 ## DXVK
