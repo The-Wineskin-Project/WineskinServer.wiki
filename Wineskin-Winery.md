@@ -1,7 +1,11 @@
 Wineskin Winery is an application dedicated to wrapper creation.
 
-After downloading the latest release archive, decompress it and place "Wineskin Winery.app"
-in /Applications or ~/Applications. The program is not co-signed, to launch it you can RMB (right mouse button) 
+Install using [homebrew](https://brew.sh/)
+```
+brew install --no-quarantine gcenx/wine/unofficial-wineskin
+```
+
+The program is not co-signed, to launch it you can RMB (right mouse button) 
 it and select Open, then Cancel, then again RMB it and select Open, and Open.
 
 ### Installed Engines  
