@@ -12,9 +12,7 @@ and Engine(s) to fill in Wine binaries.
 **Latest Master Wrapper:** Wineskin-2.9.0.9-4  
 **Latest Engine:** WS11WineCX64Bit21.1.0 / WS11WineCX21.1.0
 ## DXVK
-To enable DXVK, use Winetricks (Wineskin Launcher > Advanced > Tools)\
-and execute a custom command: `dxvk_macos.verb`\
-**Upstream DXVK does not work with macOS.**
+Simply install any of the provided DXVK verbs are only macOS versions will now be visible.
 
 _If you experience lockups check the ``LastRunWine.log`` for "GPU Lost"_\
 _Try using the following [libMoltenVK.dylib](https://github.com/Gcenx/MoltenVK/releases/download/v1.1.3/macos_cx21.tar.xz) this compile matches libMoltenVK from CrossOver-21_
