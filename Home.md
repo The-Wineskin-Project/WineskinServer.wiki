@@ -10,7 +10,7 @@ and Engine(s) to fill in Wine binaries.
 
 **Latest Wineskin Winery:** [1.8.4.2](https://github.com/Gcenx/WineskinServer/releases/download/V1.8.4.2/Wineskin.Winery.txz)  
 **Latest Master Wrapper:** Wineskin-2.9.1.1  
-**Latest Engine:** WS11WineCX64Bit21.1.0 / WS11WineCX21.1.0
+**Latest Engine:** WS11WineCX64Bit21.1.0 / WS11WineCX21.2.0
 ## DXVK
 Simply install any of the provided DXVK verbs are only macOS versions will now be visible.
 
