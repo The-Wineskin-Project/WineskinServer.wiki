@@ -10,9 +10,10 @@ and Engine(s) to fill in Wine binaries.
 
 **Latest Wineskin Winery:** [1.8.4.2](https://github.com/Gcenx/WineskinServer/releases/download/V1.8.4.2/Wineskin.Winery.txz)  
 **Latest Master Wrapper:** Wineskin-2.9.1.1  
-**Latest Engine:** WS11WineCX64Bit21.1.0 / WS11WineCX21.2.0
-## DXVK
-Simply install any of the provided DXVK verbs are only macOS versions will now be visible.
+**Latest Engine:** WS11WineCX64Bit21.2.0 / WS11WineCX21.2.0
+
+## DXVK-macOS
+Simply install any of the provided DXVK verbs as only macOS versions will now be visible.
 
 ***
 # MoltenVK
@@ -31,6 +32,7 @@ Install Steam from the winetricks menu as some options need to be disabled to av
 
 To have a functional Steam client requires using the most recent WineCX engine and add the following launch commands:   
 `-udpforce -allosarches -cef-force-32bit`
+
 ### IMPORTANT
 The quarantine flag needs to be removed from downloaded archives before extraction.  
 Removing the quarantine flag before extraction means the extracted files will be quarantine free.  
@@ -42,5 +44,4 @@ Before extraction run the following command in Terminal:
 Installing using the provided brew command will avoid the quarantine flag.
 
 ### Unknown developer?
-
 Currently no component of Wineskin is code-signed & notarized due to the nature of Wineskin, Wineskin Winery will eventually be code-signed & notarized, however the Master Wrapper won't ever be code-signed & notarized as this will only be possible after the wrapper is fully generated.
