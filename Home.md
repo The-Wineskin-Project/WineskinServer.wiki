@@ -28,9 +28,9 @@ MoltenVK-DXVK was retired as it caused problems with other Vulkan applications/g
 
 ***
 ## Steam
-Install Steam from the winetricks menu as some options need to be disabled to avoid issues.
+Install Steam from the winetricks menu as a number of workarounds are required.
 
-To have a functional Steam client requires using the most recent WineCX engine and add the following launch commands:   
+To have a fully functional Steam client requires using the most recent WineCX engine and add the following launch commands:   
 `-udpforce -allosarches -cef-force-32bit`
 
 ### IMPORTANT
