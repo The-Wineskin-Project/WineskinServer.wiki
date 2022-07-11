@@ -23,9 +23,7 @@ While -async packages are provided for download those will **never** be provided
 # MoltenVK
 Starting with Wineskin-2.9.1.0 a completely stock version of MoltenVK-1.1.8 is included this **doesn’t** affect the provided DXVK-macOS verbs.
 
-MoltenVK-1.1.9 has major regressions.
-
-Other MoltenVK versions can be found https://github.com/Gcenx/MoltenVK/releases
+Other MoltenVK versions can be found https://github.com/The-Wineskin-Project/MoltenVK/releases
 
 #### Note
 MoltenVK-DXVK was retired as it caused problems with other Vulkan applications/games only use stock/my MoltenVK packages along with the provided DXVK-macOS verbs from the winetricks menu.
