@@ -107,6 +107,7 @@ Relaunch Wabbajack, redo the manual installation with wabbajack file and it will
 
 ![Wabbajack hierarchy for Wineskin](https://i.postimg.cc/NFLn1n5d/Screen-Shot-2022-08-05-at-23-06-00.png)
 ![Wabbajack running on Mac](https://i.postimg.cc/PqYvqfy4/Screen-Shot-2022-08-05-at-23-11-28.png)  
+![With Aliases as shortcuts](https://i.postimg.cc/FsnZqQZZ/Screen-Shot-2022-08-06-at-01-35-24.png)  
 
 ### Modlist tips
 
