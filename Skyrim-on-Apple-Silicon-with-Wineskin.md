@@ -94,6 +94,7 @@ Wabbajack.exe from the website doesn't work, it doesn't download the software su
 You need the archive from GitHub.
 
 Put its content in 'drive_c/Wabbajack/' and use 'Custom EXE Creator' to set a shortcut to 'Wabbajack.exe'.
+**Use Winecfg, add Wabbajack.exe and set Windows version to Windows 10.**
 
 Launch Wabbajack, use only 'manual install' with a modlist '.wabbajack' file, inside the Wrapper, like at C: ;  
 to avoid permissions problems and Access Violations. Beware, the repertory of modlists is instacrash territory.  
