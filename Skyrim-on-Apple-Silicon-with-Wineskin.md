@@ -1,4 +1,4 @@
-# Skyrim SE/AE on Apple Silicon with Wineskin
+# How-to run Skyrim SE/AE on Apple Silicon with Wineskin
 
 **Skyrim**  
 
