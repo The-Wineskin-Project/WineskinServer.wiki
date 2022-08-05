@@ -23,10 +23,6 @@ Requirements:
 
 ***
 
-There's a video for all this if you prefer to see things:
-https://youtu.be/P3x9fOBDXl0
-
-***
 
 ## A new Wineskin wrapper 
 
