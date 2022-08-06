@@ -83,9 +83,7 @@ Refresh MO2 Downloads tab, Query info on each file in the list. Then LMB-install
 
 You can download and run the regular SKSE, put it in the Skyrim folder.  
 
-![Skyrim.app root folder](https://i.postimg.cc/053Dk4dc/Screen-Shot-2022-08-05-at-22-58-25.png)
-
-![Skyrim.app and MO2 Alias link](https://i.postimg.cc/L61fnVxR/Screen-Shot-2022-08-05-at-22-58-11.png)  
+![Screen Shot 2022-08-05 at 22 58 25](https://user-images.githubusercontent.com/47714003/183224590-8dd59da9-3b73-43a2-bf9d-084631b4d84b.png)
 
 ## Even better, Wabbajack modlists
 
@@ -98,16 +96,19 @@ Put its content in 'drive_c/Wabbajack/' and use 'Custom EXE Creator' to set a sh
 
 Launch Wabbajack, use only 'manual install' with a modlist '.wabbajack' file, inside the Wrapper, like at C: ;  
 to avoid permissions problems and Access Violations. Beware, the repertory of modlists is instacrash territory.  
-To avoid even more crashes, since Wabbajack uses Media Foundation during the installation process of a modlist for the carousel gallery of mods,  
-you must stop immediatly the auto play! It should then work mostly without hiccups.
+To avoid even more crashes, since Wabbajack uses Media Foundation during the installation process of a modlist for the  
+carousel gallery of mods, you must stop immediatly the auto play! It should then work mostly without hiccups.
 
 Sometimes, when the file to download, hash and process is very, very heavy Wabbajack hangs ;  
 you should close Wabbajack, and unarchive them files yourself, putting them in the mods folder of the modlist.  
-Relaunch Wabbajack, redo the manual installation with wabbajack file and it will get back to work, rehashing everything and finishing the setup!
+Relaunch Wabbajack, redo the manual installation with wabbajack file and it will get back to work, rehashing everything and finishing the setup!  
 
-![Wabbajack hierarchy for Wineskin](https://i.postimg.cc/NFLn1n5d/Screen-Shot-2022-08-05-at-23-06-00.png)
-![Wabbajack running on Mac](https://i.postimg.cc/PqYvqfy4/Screen-Shot-2022-08-05-at-23-11-28.png)  
-![With Aliases as shortcuts](https://i.postimg.cc/FsnZqQZZ/Screen-Shot-2022-08-06-at-01-35-24.png)  
+![Screen Shot 2022-08-05 at 23 06 00](https://user-images.githubusercontent.com/47714003/183224469-ea12c643-2fe9-4871-a7b0-b6a9abe09a99.png)  
+![Screen Shot 2022-08-05 at 23 11 28](https://user-images.githubusercontent.com/47714003/183224482-a956c774-bb36-4974-9839-ab910a2e3f1f.png)  
+
+Using Aliases, you can set up Skyrim.app as a simili-disk, with shortcuts.
+![Screen Shot 2022-08-06 at 01 47 08](https://user-images.githubusercontent.com/47714003/183224954-898b418e-25d1-4c50-a83d-9349e598b4a6.png)
+
 
 ### Modlist tips
 
@@ -117,6 +118,7 @@ I had to set d3dcompiler_47 with Winetricks, for SmoothCam, or it crashed on sta
 
 I use SSE Display Tweaks to run Borderless Upscaled 1440x900 with OSD for FPS, VRAM monitoring, medium settings from BethINI,
 no Godrays, no Screen Space Reflections and... no shadows? I might try. It runs okay on a Mac Mini M1, external USB 3.0 SATA SSD.
-About 30 frames per second. And I use a gamepad. There is no mouse capture or direct input, it's floaty. Terrible. Gamepad is much better.
+About 30 frames per second. And I use a gamepad. There is no mouse capture or direct input, it's floaty. Terrible. Gamepad is much better.  
 
-![Skyrim Keizaal modlist on Mac Mini M1](https://i.postimg.cc/nhW16LSc/Screen-Shot-2022-08-04-at-19-06-30.png)
+![Screen Shot 2022-08-04 at 19 06 30](https://user-images.githubusercontent.com/47714003/183224609-946ececb-00fd-448f-8b96-b82400152df0.png)
+
