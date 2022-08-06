@@ -81,7 +81,7 @@ Move them to 'drive_c/MO2/downloads/'.
 You need then to connect Mod Organizer to your Nexus account.  
 Refresh MO2 Downloads tab, Query info on each file in the list. Then LMB-install each.
 
-You can download and run the regular SKSE, put it in the Skyrim folder.  
+You can download and run the regular SKSE, put it in the Skyrim installation folder.  
 
 ![Screen Shot 2022-08-05 at 22 58 25](https://user-images.githubusercontent.com/47714003/183224590-8dd59da9-3b73-43a2-bf9d-084631b4d84b.png)
 
@@ -106,7 +106,7 @@ Relaunch Wabbajack, redo the manual installation with wabbajack file and it will
 ![Screen Shot 2022-08-05 at 23 06 00](https://user-images.githubusercontent.com/47714003/183224469-ea12c643-2fe9-4871-a7b0-b6a9abe09a99.png)  
 ![Screen Shot 2022-08-05 at 23 11 28](https://user-images.githubusercontent.com/47714003/183224482-a956c774-bb36-4974-9839-ab910a2e3f1f.png)  
 
-Using Aliases, you can set up Skyrim.app as a simili-disk, with shortcuts.
+Using Aliases, you can set up Skyrim.app as a simili-disk, with shortcuts.  
 ![Screen Shot 2022-08-06 at 01 47 08](https://user-images.githubusercontent.com/47714003/183224954-898b418e-25d1-4c50-a83d-9349e598b4a6.png)
 
 
@@ -121,4 +121,3 @@ no Godrays, no Screen Space Reflections and... no shadows? I might try. It runs 
 About 30 frames per second. And I use a gamepad. There is no mouse capture or direct input, it's floaty. Terrible. Gamepad is much better.  
 
 ![Screen Shot 2022-08-04 at 19 06 30](https://user-images.githubusercontent.com/47714003/183224609-946ececb-00fd-448f-8b96-b82400152df0.png)
-
