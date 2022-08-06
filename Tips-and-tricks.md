@@ -32,3 +32,4 @@ You can set /drive_c/windows/explorer.exe as the default executable ; after what
 your windows filesystem, e.g. launch custom tools directly like mod managers, setup executables etc.
 
 Try [Explorer++](https://explorerplusplus.com/).
+Try [Windows File Manager](https://github.com/microsoft/winfile)
