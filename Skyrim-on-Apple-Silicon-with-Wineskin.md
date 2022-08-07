@@ -40,7 +40,7 @@ Go to Advanced Settings, launch Winetricks.
 You need to use these tricks:  
 dotnet48  
 vcrun2019  
-dxvk1102  
+dxvk1103 or more recent  
 d3dx11_43  
 d3dcompiler_43  
 d3dcompiler_47  
@@ -116,8 +116,10 @@ I ran Keizaal successfully!
 I had to remove the *Root Builder* plugin because of permissions problems, and move all the root files to the Skyrim folder.  
 I had to set d3dcompiler_47 with Winetricks, for SmoothCam, or it crashed on starting a new game. I had only set d3dcompiler_43.  
 
-I use SSE Display Tweaks to run Borderless Upscaled 1440x900 with OSD for FPS, VRAM monitoring, medium settings from BethINI,
-no Godrays, no Screen Space Reflections and... no shadows? I might try. It runs okay on a Mac Mini M1, external USB 3.0 SATA SSD.
-About 30 frames per second. And I use a gamepad. There is no mouse capture or direct input, it's floaty. Terrible. Gamepad is much better.  
+I use SSE Display Tweaks to run the OSD for FPS, VRAM monitoring, 1280x800 medium settings from BethINI,
+no Godrays, No SSAO, no Screen Space Reflections and... no shadows? I might try. It runs okay on a Mac Mini M1, external Samsung T7 SSD.
+About 30 frames per second. And I use a gamepad, a Logitech F310 in Dinput mode. There is no mouse capture or direct input, it's floaty.  Terrible. Gamepad is much better.  
+
+I don't know why yet, but running the Poor preset of BethINI causes a crash at start with EXCEPTION_ACCESS_VIOLATION on d3d11.dll.
 
 ![Screen Shot 2022-08-04 at 19 06 30](https://user-images.githubusercontent.com/47714003/183224609-946ececb-00fd-448f-8b96-b82400152df0.png)
