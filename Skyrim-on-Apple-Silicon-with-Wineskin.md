@@ -118,7 +118,7 @@ I had to set d3dcompiler_47 with Winetricks, for SmoothCam, or it crashed on sta
 
 I use SSE Display Tweaks to run the OSD for FPS, VRAM monitoring, 1280x800 medium settings from BethINI,
 no Godrays, No SSAO, no Screen Space Reflections and... no shadows? I might try. It runs okay on a Mac Mini M1, external Samsung T7 SSD.
-About 30 frames per second. And I use a gamepad, a Logitech F310 in Dinput mode. There is no mouse capture or direct input, it's floaty.  Terrible. Gamepad is much better.  
+About 30 frames per second. And I use a gamepad, a Stadia Controller in wired mode. There is no mouse capture or direct input, it's floaty.  Terrible. Gamepad is much better.  
 
 I don't know why yet, but running the Poor preset of BethINI causes a crash at start with EXCEPTION_ACCESS_VIOLATION on d3d11.dll.
 
