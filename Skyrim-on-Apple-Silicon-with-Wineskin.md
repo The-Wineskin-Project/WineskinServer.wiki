@@ -45,18 +45,14 @@ d3dx11_43
 d3dcompiler_43  
 d3dcompiler_47  
 faudio  
-  
+steam  
+
 When done, close Winetricks.  
 
 ## Steam and Skyrim setup
 
-Either use Winetricks to get Steam and
-move Steam from Program Files to drive_c.  
-
-Or use SteamSetup.exe and install Steam to "C:\Steam", then run Winetricks steam.
-
 At Wineskin tools, launch 'Custom EXE creator' and  
-make 'Steam' for '"C:\Steam\Steam.exe" -udpforce -allosarches -cef-force-32bit'.  
+make 'Steam' for '"C:\Program Files (x86)\Steam\Steam.exe" -udpforce -allosarches -cef-force-32bit'.  
 This creates a launcher for Steam at the root. Use it to launch Steam.  
 Launch Steam. Open your account. 
 
