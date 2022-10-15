@@ -9,7 +9,7 @@ and Engine(s) to fill in Wine binaries.
 [Tips and tricks](Tips-and-tricks)
 
 **Latest Wineskin Winery:** [1.8.4.2](https://github.com/Gcenx/WineskinServer/releases/download/V1.8.4.2/Wineskin.Winery.txz)  
-**Latest Master Wrapper:** Wineskin-2.9.1.5  
+**Latest Master Wrapper:** Wineskin-2.9.1.5 (MoltenVK-1.1.11)  
 **Latest Engine:** WS11WineCX64Bit21.2.0 / WS11WineCX21.2.0
 
 # DXVK
@@ -21,7 +21,7 @@ While -async packages are provided for download those will **never** be provided
 
 ***
 # MoltenVK
-Starting with Wineskin-2.9.1.0 a completely stock version of MoltenVK-1.1.8 is included this **doesn’t** affect the provided DXVK-macOS verbs.
+Starting with Wineskin-2.9.1.0 a completely stock version of MoltenVK is included this **doesn’t** affect the provided DXVK-macOS verbs.
 
 Other MoltenVK versions can be found https://github.com/The-Wineskin-Project/MoltenVK/releases
 
