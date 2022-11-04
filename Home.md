@@ -10,7 +10,7 @@ and Engine(s) to fill in Wine binaries.
 
 **Latest Wineskin Winery:** [1.8.4.2](https://github.com/Gcenx/WineskinServer/releases/download/V1.8.4.2/Wineskin.Winery.txz)  
 **Latest Master Wrapper:** Wineskin-2.9.1.5 (MoltenVK-1.1.11)  
-**Latest Engine:** WS11WineCX64Bit22.0.0
+**Latest Engine:** WS11WineCX64Bit22.0.1
 
 # DXVK
 Simply install any of the provided DXVK verbs as only macOS versions will now be visible.
@@ -33,7 +33,14 @@ MoltenVK-DXVK was retired as it caused problems with other Vulkan applications/g
 Install Steam from the winetricks menu as a number of workarounds are required.
 
 To have a fully functional Steam client requires using the most recent WineCX engine and add the following launch commands:   
-`-noreactlogin -udpforce -allosarches -cef-force-32bit`
+```
+-udpforce -allosarches -cef-force-32bit
+```
+
+For legacy Engines also add;
+```
+-noreactlogin
+```
 
 # IMPORTANT
 The quarantine flag needs to be removed from downloaded archives before extraction.  
