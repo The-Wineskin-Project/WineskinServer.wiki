@@ -37,7 +37,7 @@ To have a fully functional Steam client requires using the most recent WineCX en
 -udpforce -allosarches -cef-force-32bit
 ```
 
-For legacy Engines also add;
+Legacy Engines might require;
 ```
 -noreactlogin
 ```
