@@ -37,10 +37,16 @@ To have a fully functional Steam client requires using the most recent WineCX en
 -udpforce -allosarches -cef-force-32bit
 ```
 
+From Steams menu open steam, settings Interface and uncheck `Enable GPU accelerated rendering in web views (requires a restart`\
+Doing this should get a fully working Steam client that doesn't lockup.
+
+<br>
+
 Legacy Engines might require;
 ```
 -noreactlogin
 ```
+_This flag doesn't work with the latest Steam Beta client_
 
 # IMPORTANT
 The quarantine flag needs to be removed from downloaded archives before extraction.  
