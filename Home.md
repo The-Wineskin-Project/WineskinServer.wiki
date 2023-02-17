@@ -10,7 +10,7 @@ and Engine(s) to fill in Wine binaries.
 
 **Latest Wineskin Winery:** [1.8.4.2](https://github.com/Gcenx/WineskinServer/releases/download/V1.8.4.2/Wineskin.Winery.txz)  
 **Latest Master Wrapper:** Wineskin-2.9.1.6 (MoltenVK-1.2.2)  
-**Latest Engine:** WS11WineCX64Bit22.0.1-1
+**Latest Engine:** WS11WineCX64Bit22.0.1-2
 
 # DXVK
 Simply install any of the provided DXVK verbs as only macOS versions will now be visible.
@@ -36,17 +36,6 @@ To have a fully functional Steam client requires using the most recent WineCX en
 ```
 -udpforce -allosarches -cef-force-32bit
 ```
-
-From Steams menu open steam, settings Interface and uncheck `Enable GPU accelerated rendering in web views (requires a restart`\
-Doing this should get a fully working Steam client that doesn't lockup.
-
-<br>
-
-Legacy Engines might require;
-```
--noreactlogin
-```
-_This flag doesn't work with the latest Steam Beta client_
 
 # IMPORTANT
 The quarantine flag needs to be removed from downloaded archives before extraction.  
