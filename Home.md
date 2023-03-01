@@ -34,8 +34,9 @@ Install Steam from the winetricks menu as a number of workarounds are required.
 
 To have a fully functional Steam client requires using the most recent WineCX engine and add the following launch commands:   
 ```
--udpforce -allosarches -cef-force-32bit
+-allosarches -cef-force-32bit
 ```
+
 
 # IMPORTANT
 The quarantine flag needs to be removed from downloaded archives before extraction.  
