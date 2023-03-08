@@ -44,7 +44,7 @@ Removing the quarantine flag before extraction means the extracted files will be
 
 **Use the default Archive utility** (Keka won't do!) to deal with Wineskin archives.  
 Before extraction run the following command in Terminal:  
-`xattr -drs com.apple.quarantine /PATH/TO/DOWNLOADED/ARCHIVE.tar.xz`
+`/use/bin/xattr -drs com.apple.quarantine /PATH/TO/DOWNLOADED/ARCHIVE.tar.xz`
 
 Installing using the provided brew command will avoid the quarantine flag.
 
