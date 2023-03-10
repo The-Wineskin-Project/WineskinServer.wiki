@@ -9,7 +9,7 @@ and Engine(s) to fill in Wine binaries.
 [Tips and tricks](Tips-and-tricks)
 
 **Latest Wineskin Winery:** [1.8.4.2](https://github.com/Gcenx/WineskinServer/releases/download/V1.8.4.2/Wineskin.Winery.txz)  
-**Latest Master Wrapper:** Wineskin-2.9.1.6 (MoltenVK-1.2.2)  
+**Latest Master Wrapper:** Wineskin-2.9.1.7 (MoltenVK-1.2.2)  
 **Latest Engine:** WS11WineCX64Bit22.0.1-2
 
 # DXVK
@@ -30,13 +30,22 @@ MoltenVK-DXVK was retired as it caused problems with other Vulkan applications/g
 
 ***
 # Steam
-Install Steam from the winetricks menu as a number of workarounds are required.
+Steam can be installed using the Windows installer or via winetricks.
 
-To have a fully functional Steam client requires using the most recent WineCX engine and add the following launch commands:   
+The latest master wrapper and engine are _required_ for Steam to work fully
+
+<p>
+<details><summary>If additional launch arguments are required</summary>
+
+<br>
+
+Prepend these to any custom arguments
 ```
 -allosarches -cef-force-32bit
 ```
 
+</details>
+</p>
 
 # IMPORTANT
 The quarantine flag needs to be removed from downloaded archives before extraction.  
