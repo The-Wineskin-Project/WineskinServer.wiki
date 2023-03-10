@@ -10,7 +10,7 @@ and Engine(s) to fill in Wine binaries.
 
 **Latest Wineskin Winery:** [1.8.4.2](https://github.com/Gcenx/WineskinServer/releases/download/V1.8.4.2/Wineskin.Winery.txz)  
 **Latest Master Wrapper:** Wineskin-2.9.1.7 (MoltenVK-1.2.2)  
-**Latest Engine:** WS11WineCX64Bit22.0.1-2
+**Latest Engine:** WS11WineCX64Bit22.1.0-rc1
 
 # DXVK
 Simply install any of the provided DXVK verbs as only macOS versions will now be visible.
@@ -32,7 +32,7 @@ MoltenVK-DXVK was retired as it caused problems with other Vulkan applications/g
 # Steam
 Steam can be installed using the Windows installer or via winetricks.
 
-The latest master wrapper and engine are _required_ for Steam to work fully
+The latest master wrapper and WS11WineCX64Bit22.0.1-2 or greater are _required_ for Steam to work fully
 
 <p>
 <details><summary>If additional launch arguments are required</summary>
