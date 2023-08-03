@@ -23,10 +23,10 @@ While -async packages are provided for download those will **never** be provided
 # MoltenVK
 Starting with Wineskin-2.9.1.0 a completely stock version of MoltenVK is included this **doesn’t** affect the provided DXVK-macOS verbs.
 
-Other MoltenVK versions can be found https://github.com/The-Wineskin-Project/MoltenVK/releases
+Other MoltenVK versions can be found https://github.com/KhronosGroup/MoltenVK/releases
 
 #### Note
-MoltenVK-DXVK was retired as it caused problems with other Vulkan applications/games only use stock/my MoltenVK packages along with the provided DXVK-macOS verbs from the winetricks menu.
+MoltenVK-DXVK was retired as it caused problems with other Vulkan applications/games only use stock MoltenVK.
 
 ***
 # Steam
@@ -58,4 +58,4 @@ Before extraction run the following command in Terminal:
 Installing using the provided brew command will avoid the quarantine flag.
 
 # Unknown developer?
-Currently no component of Wineskin is code-signed & notarized due to the nature of Wineskin, Wineskin Winery will eventually be code-signed & notarized, however the Master Wrapper won't ever be code-signed & notarized as this will only be possible after the wrapper is fully generated.
+I don’t have an Apple Developers license so it’s not code-signed & notarized.
