@@ -9,7 +9,7 @@ and Engine(s) to fill in Wine binaries.
 [Tips and tricks](Tips-and-tricks)
 
 **Latest Wineskin Winery:** [1.8.4.2](https://github.com/Gcenx/WineskinServer/releases/download/V1.8.4.2/Wineskin.Winery.txz)  
-**Latest Master Wrapper:** Wineskin-2.9.1.9 (MoltenVK-1.2.3)  
+**Latest Master Wrapper:** Wineskin-2.9.2.0 (MoltenVK-1.2.5)  
 **Latest Engine:** WS11WineCX64Bit22.1.1-14(_D3DMetal-v1.0.4)
 
 # DXVK
