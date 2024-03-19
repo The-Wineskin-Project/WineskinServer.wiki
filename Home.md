@@ -8,9 +8,14 @@ and Engine(s) to fill in Wine binaries.
 [Wineskin Launcher and Wrappers](Wineskin-Launcher-and-Wrappers)  
 [Tips and tricks](Tips-and-tricks)
 
-**Latest Wineskin Winery:** [1.8.4.2](https://github.com/Gcenx/WineskinServer/releases/download/V1.8.4.2/Wineskin.Winery.txz)  
-**Latest Master Wrapper:** Wineskin-2.9.2.0 (MoltenVK-1.2.5)  
-**Latest Engine:** WS11WineCX64Bit23.7.1-(_D3DMetal-v1.1)
+**Latest Wineskin Winery:** [2.0](https://github.com/The-Wineskin-Project/Winery/releases/download/2.0/wineskin-winery-v2.0.tar.xz)
+
+**Latest Master Wrapper:** Wineskin-3.0
+- D3DMetal-v1.1
+- MoltenVK-1.2.5 CX (default)
+- MoltenVK-1.2.8 (non-default)
+
+**Latest Engine:** WS11WineCX64Bit23.7.1)
 
 # DXVK
 Simply install any of the provided DXVK verbs as only macOS versions will now be visible.\
