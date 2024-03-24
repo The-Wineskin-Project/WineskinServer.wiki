@@ -40,7 +40,7 @@ Go to Advanced Settings, launch Winetricks.
 You need to use these tricks:  
 dotnet48  
 vcrun2019  
-dxvk1103 or more recent  
+dxvk  
 d3dx11_43  
 d3dcompiler_43  
 d3dcompiler_47  
