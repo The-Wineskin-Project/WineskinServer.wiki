@@ -18,7 +18,7 @@ and Engine(s) to fill in Wine binaries.
 **Latest Engine:** WS12WineCX64Bit23.7.1-1
 
 # DXVK
-Simply install any of the provided DXVK verbs as only macOS versions will now be visible.
+Simply install the DXVK verb.
 
 #### Note
 These packages are also available directly from https://github.com/Gcenx/DXVK-macOS/releases \
