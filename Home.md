@@ -15,7 +15,7 @@ and Engine(s) to fill in Wine binaries.
 - MoltenVK-1.2.5 CX (default)
 - MoltenVK-1.2.8 (non-default)
 
-**Latest Engine:** WS12WineCX64Bit23.7.1
+**Latest Engine:** WS12WineCX64Bit23.7.1-1
 
 # DXVK
 Simply install any of the provided DXVK verbs as only macOS versions will now be visible.
