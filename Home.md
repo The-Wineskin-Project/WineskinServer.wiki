@@ -8,7 +8,7 @@ and Engine(s) to fill in Wine binaries.
 [Wineskin Launcher and Wrappers](Wineskin-Launcher-and-Wrappers)  
 [Tips and tricks](Tips-and-tricks)
 
-**Latest Wineskin Winery:** [2.0](https://github.com/The-Wineskin-Project/Winery/releases/download/2.0/wineskin-winery-v2.0.tar.xz)
+**Latest Wineskin Winery:** [2.0.1](https://github.com/The-Wineskin-Project/Winery/releases/download/2.0.1/wineskin-winery-v2.0.1.tar.xz)
 
 **Latest Master Wrapper:** Wineskin-3.0.1
 - D3DMetal-v1.1
