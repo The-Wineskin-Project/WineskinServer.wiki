@@ -64,3 +64,10 @@ Installing using the provided brew command will avoid the quarantine flag.
 
 # Unknown developer?
 I don’t have an Apple Developers license so it’s not code-signed & notarized.
+
+# adhoc code-signing?
+As of Wineskin-3.0.1 it’s now possible
+```
+/usr/bin/codesign --force --deep --sign - MyCoolWrapper.app
+```
+Doing this will resolve permission related issues.
