@@ -46,7 +46,7 @@ The latest master wrapper and WS11WineCX64Bit22.0.1-2 or greater are _required_ 
 
 Prepend these to any custom arguments
 ```
--allosarches -cef-force-32bit
+-cef-in-process-gpu -cef-disable-sandbox -cef-disable-gpu
 ```
 
 </details>
