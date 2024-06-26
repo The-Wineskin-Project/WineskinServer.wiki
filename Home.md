@@ -25,15 +25,7 @@ These packages are also available directly from https://github.com/Gcenx/DXVK-ma
 While -async packages are provided for download those will **never** be provided directly via the winetricks menu.
 
 ***
-# MoltenVK
-Starting with Wineskin-2.9.1.0 a completely stock version of MoltenVK is included this **doesn’t** affect the provided DXVK-macOS verbs.
 
-Other MoltenVK versions can be found https://github.com/KhronosGroup/MoltenVK/releases
-
-#### Note
-MoltenVK-DXVK was retired as it caused problems with other Vulkan applications/games only use stock MoltenVK.
-
-***
 # Steam
 Steam can be installed using the Windows installer or via winetricks.
 
