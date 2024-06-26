@@ -12,6 +12,7 @@ and Engine(s) to fill in Wine binaries.
 
 **Latest Master Wrapper:** Wineskin-3.0.4
 - D3DMetal-v2.0b1
+- GStreamer.framework-v1.24.5
 - MoltenVK-1.2.5 CX (default)
 - MoltenVK-1.2.8 (non-default)
 
