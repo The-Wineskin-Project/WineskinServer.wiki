@@ -10,7 +10,7 @@ and Engine(s) to fill in Wine binaries.
 
 **Latest Wineskin Winery:** [2.0.2](https://github.com/The-Wineskin-Project/Winery/releases/download/2.0.2/wineskin-winery-v2.0.2.tar.xz)
 
-**Latest Master Wrapper:** Wineskin-3.0.5
+**Latest Master Wrapper:** Wineskin-3.0.5-1
 - D3DMetal-v2.0b1
 - GStreamer.framework-v1.24.5
 - MoltenVK-1.2.5 CX (default)
